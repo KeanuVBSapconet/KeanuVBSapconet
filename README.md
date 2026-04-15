@@ -60,8 +60,7 @@ I'm open to collaborating on interesting projects, especially those involving:
 
 ## 📫 Contact
 
-* GitHub: (your profile link)
-* LinkedIn: (your LinkedIn link)
+* LinkedIn: https://www.linkedin.com/in/keanu-dean-ver-burgh/
 
 ## 📊 GitHub Stats
 
